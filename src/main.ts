@@ -6,7 +6,7 @@ const client = new Client({
   intents: [GatewayIntentBits.Guilds, GatewayIntentBits.GuildMessages, GatewayIntentBits.MessageContent],
 });
 
-async function main(): Promise<void> {
+async function main() {
   console.log("Starting...");
 
   const token = process.env.BOT_TOKEN;
