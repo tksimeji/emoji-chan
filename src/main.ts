@@ -71,7 +71,7 @@ async function main() {
   await client.login(token);
 }
 
-async function shutdown(signal: string): Promise<void> {
+async function shutdown(signal: string) {
   console.log(`\nReceived ${signal}, shutting down...`);
 
   try {
